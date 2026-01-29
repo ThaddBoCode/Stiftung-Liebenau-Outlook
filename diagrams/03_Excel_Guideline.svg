@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="850" fill="#f8f9fa"/>
+
+  <!-- Title -->
+  <text x="600" y="40" text-anchor="middle" font-size="26" font-weight="bold" fill="#1a365d">Excel-Guideline: Die "Excel-Magie" im Detail</text>
+  <text x="600" y="65" text-anchor="middle" font-size="14" fill="#4a5568">Schritt-für-Schritt Anleitung für die manuelle Datenverarbeitung</text>
+
+  <!-- ==================== SCHRITT A ==================== -->
+  <g transform="translate(30, 90)">
+    <!-- Header -->
+    <rect width="550" height="45" rx="8" fill="#38a169"/>
+    <text x="20" y="30" font-size="18" font-weight="bold" fill="#ffffff">Schritt A: Bereinigung der Vorstandsliste</text>
+    <text x="530" y="30" text-anchor="end" font-size="12" fill="#c6f6d5">(Plan Schritt 4 &amp; 5)</text>
+
+    <!-- Container -->
+    <rect y="50" width="550" height="700" rx="8" fill="#f0fff4" stroke="#38a169" stroke-width="2"/>
+
+    <!-- Ziel -->
+    <g transform="translate(15, 65)">
+      <rect width="520" height="40" rx="6" fill="#c6f6d5" stroke="#276749" stroke-width="2"/>
+      <text x="260" y="17" text-anchor="middle" font-size="12" font-weight="bold" fill="#276749">ZIEL</text>
+      <text x="260" y="32" text-anchor="middle" font-size="11" fill="#276749">Eine Liste, keine doppelten Personen, Zuordnung klar</text>
+    </g>
+
+    <!-- Step A.1 -->
+    <g transform="translate(15, 120)">
+      <rect width="520" height="70" rx="6" fill="#ffffff" stroke="#38a169" stroke-width="1.5"/>
+      <circle cx="25" cy="20" r="15" fill="#38a169"/>
+      <text x="25" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">1</text>
+      <text x="50" y="20" font-size="13" font-weight="bold" fill="#276749">Zusammenführen</text>
+      <text x="50" y="38" font-size="11" fill="#4a5568">• Kopiere Vorstand 1 und Vorstand 2 in ein Blatt</text>
+      <text x="50" y="53" font-size="11" fill="#4a5568">• Füge Spalte "Quelle" hinzu (Wert: "V1" oder "V2")</text>
+    </g>
+
+    <!-- Step A.2 -->
+    <g transform="translate(15, 200)">
+      <rect width="520" height="70" rx="6" fill="#ffffff" stroke="#38a169" stroke-width="1.5"/>
+      <circle cx="25" cy="20" r="15" fill="#38a169"/>
+      <text x="25" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">2</text>
+      <text x="50" y="20" font-size="13" font-weight="bold" fill="#276749">Standardisieren</text>
+      <text x="50" y="38" font-size="11" fill="#4a5568">• Telefonnummern: keine Leerzeichen, +49 Format</text>
+      <text x="50" y="53" font-size="11" fill="#4a5568">• E-Mail-Adressen: klein geschrieben</text>
+    </g>
+
+    <!-- Step A.3 -->
+    <g transform="translate(15, 280)">
+      <rect width="520" height="100" rx="6" fill="#fef3c7" stroke="#d69e2e" stroke-width="2"/>
+      <circle cx="25" cy="20" r="15" fill="#d69e2e"/>
+      <text x="25" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">3</text>
+      <text x="50" y="20" font-size="13" font-weight="bold" fill="#744210">Dubletten finden (Schlüssel = E-Mail)</text>
+      <rect x="50" y="30" width="455" height="55" rx="4" fill="#ffffff" stroke="#d69e2e"/>
+      <text x="60" y="48" font-size="10" fill="#4a5568">1. Spalte E-Mail markieren</text>
+      <text x="60" y="62" font-size="10" fill="#4a5568">2. Bedingte Formatierung → "Doppelte Werte hervorheben"</text>
+      <text x="60" y="76" font-size="10" fill="#4a5568">3. Nach E-Mail sortieren</text>
+    </g>
+
+    <!-- Step A.4 -->
+    <g transform="translate(15, 390)">
+      <rect width="520" height="130" rx="6" fill="#fff5f5" stroke="#e53e3e" stroke-width="2"/>
+      <circle cx="25" cy="20" r="15" fill="#e53e3e"/>
+      <text x="25" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">4</text>
+      <text x="50" y="20" font-size="13" font-weight="bold" fill="#c53030">Manuelle Entscheidung bei Dubletten</text>
+      <text x="50" y="40" font-size="11" fill="#742a2a" font-weight="bold">Wenn "Müller" zweimal auftaucht (V1 + V2):</text>
+      <rect x="50" y="48" width="455" height="70" rx="4" fill="#ffffff" stroke="#e53e3e"/>
+      <text x="60" y="65" font-size="10" fill="#4a5568">1. Daten in einer Zeile zusammenführen</text>
+      <text x="70" y="78" font-size="9" fill="#718096">(z.B. V1 hat Handy, V2 hat Adresse → alles in erste Zeile)</text>
+      <text x="60" y="93" font-size="10" fill="#4a5568">2. Spalte "Quelle" auf "Beide" setzen</text>
+      <text x="60" y="106" font-size="10" fill="#4a5568">3. Zweite Zeile löschen</text>
+    </g>
+
+    <!-- Step A.5 -->
+    <g transform="translate(15, 530)">
+      <rect width="520" height="85" rx="6" fill="#ffffff" stroke="#38a169" stroke-width="1.5"/>
+      <circle cx="25" cy="20" r="15" fill="#38a169"/>
+      <text x="25" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">5</text>
+      <text x="50" y="20" font-size="13" font-weight="bold" fill="#276749">Dubletten ohne E-Mail (Namens-Check)</text>
+      <text x="50" y="40" font-size="11" fill="#4a5568">• Nach "Nachname" sortieren</text>
+      <text x="50" y="55" font-size="11" fill="#4a5568">• Liste visuell durchgehen</text>
+      <text x="50" y="70" font-size="11" fill="#4a5568">• Entscheiden: "Hans Müller" = "H. Müller"? → Zusammenführen</text>
+    </g>
+
+    <!-- Ergebnis A -->
+    <g transform="translate(15, 630)">
+      <rect width="520" height="55" rx="6" fill="#276749" stroke="#276749" stroke-width="2"/>
+      <text x="260" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">ERGEBNIS Schritt A</text>
+      <text x="260" y="42" text-anchor="middle" font-size="11" fill="#c6f6d5">Jede reale Person nur 1x | Spalte "Quelle" (V1, V2, Beide)</text>
+    </g>
+  </g>
+
+  <!-- ==================== SCHRITT B ==================== -->
+  <g transform="translate(610, 90)">
+    <!-- Header -->
+    <rect width="560" height="45" rx="8" fill="#805ad5"/>
+    <text x="20" y="30" font-size="18" font-weight="bold" fill="#ffffff">Schritt B: Übertrag in die CRM Liste</text>
+    <text x="540" y="30" text-anchor="end" font-size="12" fill="#e9d8fd">(Plan Schritt 7)</text>
+
+    <!-- Container -->
+    <rect y="50" width="560" height="700" rx="8" fill="#faf5ff" stroke="#805ad5" stroke-width="2"/>
+
+    <!-- Ziel -->
+    <g transform="translate(15, 65)">
+      <rect width="530" height="40" rx="6" fill="#e9d8fd" stroke="#805ad5" stroke-width="2"/>
+      <text x="265" y="17" text-anchor="middle" font-size="12" font-weight="bold" fill="#553c9a">ZIEL</text>
+      <text x="265" y="32" text-anchor="middle" font-size="11" fill="#553c9a">CRM-Liste ist Master (wegen IDs), wird aber von Vorstand-Daten dominiert</text>
+    </g>
+
+    <!-- Step B.1 -->
+    <g transform="translate(15, 120)">
+      <rect width="530" height="50" rx="6" fill="#ffffff" stroke="#805ad5" stroke-width="1.5"/>
+      <circle cx="25" cy="18" r="15" fill="#805ad5"/>
+      <text x="25" y="23" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">1</text>
+      <text x="50" y="18" font-size="13" font-weight="bold" fill="#553c9a">Vorbereitung</text>
+      <text x="50" y="36" font-size="11" fill="#4a5568">Öffne die CRM-Export-Liste → Das ist deine Arbeitsdatei</text>
+    </g>
+
+    <!-- Step B.2 -->
+    <g transform="translate(15, 180)">
+      <rect width="530" height="50" rx="6" fill="#ffffff" stroke="#805ad5" stroke-width="1.5"/>
+      <circle cx="25" cy="18" r="15" fill="#805ad5"/>
+      <text x="25" y="23" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">2</text>
+      <text x="50" y="18" font-size="13" font-weight="bold" fill="#553c9a">Mapping-Schlüssel festlegen</text>
+      <text x="50" y="36" font-size="11" fill="#4a5568">Kriterium zum Vergleichen: meistens die E-Mail-Adresse</text>
+    </g>
+
+    <!-- Step B.3 -->
+    <g transform="translate(15, 240)">
+      <rect width="530" height="100" rx="6" fill="#fef3c7" stroke="#d69e2e" stroke-width="2"/>
+      <circle cx="25" cy="20" r="15" fill="#d69e2e"/>
+      <text x="25" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">3</text>
+      <text x="50" y="20" font-size="13" font-weight="bold" fill="#744210">SVERWEIS / XLOOKUP nutzen</text>
+      <rect x="50" y="32" width="465" height="55" rx="4" fill="#ffffff" stroke="#d69e2e"/>
+      <text x="60" y="50" font-size="10" fill="#4a5568">1. In CRM-Liste temporäre Spalten erstellen (z.B. "Vorstand_Telefon")</text>
+      <text x="60" y="65" font-size="10" fill="#4a5568">2. Mit SVERWEIS Daten aus Vorstandsliste anhand E-Mail holen</text>
+      <text x="60" y="80" font-size="10" fill="#4a5568">3. Daten automatisch in die CRM-Liste ziehen</text>
+    </g>
+
+    <!-- Step B.4 -->
+    <g transform="translate(15, 350)">
+      <rect width="530" height="115" rx="6" fill="#fff5f5" stroke="#e53e3e" stroke-width="2"/>
+      <circle cx="25" cy="20" r="15" fill="#e53e3e"/>
+      <text x="25" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">4</text>
+      <text x="50" y="20" font-size="13" font-weight="bold" fill="#c53030">Die "Vorrang-Logik" anwenden</text>
+      <text x="50" y="40" font-size="11" fill="#742a2a">Finale Spalte erstellen, z.B. "Final_Telefon":</text>
+      <rect x="50" y="48" width="465" height="55" rx="4" fill="#2d3748"/>
+      <text x="282" y="70" text-anchor="middle" font-size="11" fill="#68d391" font-family="Consolas, monospace">=WENN(ISTLEER(Vorstand_Telefon);</text>
+      <text x="282" y="88" text-anchor="middle" font-size="11" fill="#68d391" font-family="Consolas, monospace">CRM_Telefon; Vorstand_Telefon)</text>
+    </g>
+
+    <!-- Erklärung -->
+    <g transform="translate(15, 475)">
+      <rect width="530" height="45" rx="4" fill="#e8f4fd" stroke="#3182ce"/>
+      <text x="265" y="18" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c5282">Übersetzt:</text>
+      <text x="265" y="35" text-anchor="middle" font-size="10" fill="#2c5282">Wenn Vorstand eine Nummer hat → nimm diese. Wenn nicht → behalte CRM.</text>
+    </g>
+
+    <!-- Step B.5 -->
+    <g transform="translate(15, 530)">
+      <rect width="530" height="65" rx="6" fill="#ffffff" stroke="#805ad5" stroke-width="1.5"/>
+      <circle cx="25" cy="18" r="15" fill="#805ad5"/>
+      <text x="25" y="23" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">5</text>
+      <text x="50" y="18" font-size="13" font-weight="bold" fill="#553c9a">Neue Kontakte hinzufügen</text>
+      <text x="50" y="38" font-size="11" fill="#4a5568">• Vorstandsliste filtern: alle die im CRM NICHT gefunden wurden</text>
+      <text x="50" y="53" font-size="11" fill="#4a5568">• Diese Zeilen unten an CRM-Liste anfügen (Spalte "ID" leer lassen!)</text>
+    </g>
+
+    <!-- Step B.6 -->
+    <g transform="translate(15, 605)">
+      <rect width="530" height="50" rx="6" fill="#ffffff" stroke="#805ad5" stroke-width="1.5"/>
+      <circle cx="25" cy="18" r="15" fill="#805ad5"/>
+      <text x="25" y="23" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">6</text>
+      <text x="50" y="18" font-size="13" font-weight="bold" fill="#553c9a">Zuordnung setzen</text>
+      <text x="50" y="36" font-size="11" fill="#4a5568">Spalte "Zuordnung_Steuerungstabelle" mit V1/V2/Beide befüllen</text>
+    </g>
+
+    <!-- Ergebnis B -->
+    <g transform="translate(15, 670)">
+      <rect width="530" height="55" rx="6" fill="#553c9a"/>
+      <text x="265" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">ERGEBNIS Schritt B</text>
+      <text x="265" y="42" text-anchor="middle" font-size="11" fill="#e9d8fd">Master-Import-Liste fertig für CRM Upsert!</text>
+    </g>
+  </g>
+
+  <!-- Arrow between A and B -->
+  <g transform="translate(580, 450)">
+    <path d="M0 0 L20 0" stroke="#38a169" stroke-width="4" marker-end="url(#arrowGreen)"/>
+  </g>
+</svg>
